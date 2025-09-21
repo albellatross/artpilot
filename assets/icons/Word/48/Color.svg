@@ -1,0 +1,28 @@
+<svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="12.0701" y="5.03516" width="32" height="38" rx="4.25" fill="#41A5EE"/>
+<path d="M12.0701 15.0352H44.0701V24.0352H12.0701V15.0352Z" fill="#2B7CD3"/>
+<path d="M12.0701 24.0352H44.0701V33.0352H12.0701V24.0352Z" fill="#185ABD"/>
+<path d="M12.0701 33.0352H44.0701V38.7852C44.0701 41.1324 42.1673 43.0352 39.8201 43.0352H16.3201C13.9729 43.0352 12.0701 41.1324 12.0701 38.7852V33.0352Z" fill="#103F91"/>
+<mask id="mask0_96_5319" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="12" y="5" width="33" height="39">
+<rect x="12.0701" y="5.03516" width="32" height="38" rx="4.25" fill="#41A5EE"/>
+</mask>
+<g mask="url(#mask0_96_5319)">
+<g filter="url(#filter0_f_96_5319)">
+<rect x="4.07007" y="16.0352" width="20" height="19" rx="1.75" fill="#272320"/>
+</g>
+</g>
+<rect x="4.07007" y="14.0352" width="20" height="20" rx="1.75" fill="url(#paint0_linear_96_5319)"/>
+<path d="M22.2011 18.0264L18.9185 30.0347H16.5905L14.363 21.7947C14.3127 21.5993 14.2709 21.3955 14.2374 21.1834C14.2039 20.9656 14.1816 20.7396 14.1704 20.5051H14.1369C14.1146 20.7451 14.0839 20.9712 14.0448 21.1834C14.0113 21.3955 13.9694 21.5965 13.9192 21.7863L11.6498 30.0347H9.27996L5.93872 18.0264H8.19133L10.31 26.6349C10.3602 26.8135 10.3993 27.0117 10.4272 27.2294C10.4551 27.4416 10.4774 27.6732 10.4942 27.9245H10.5361C10.5528 27.7402 10.5807 27.5393 10.6198 27.3215C10.6645 27.1038 10.7203 26.8693 10.7873 26.6181L13.2074 18.0264H15.326L17.587 26.7019C17.6261 26.8526 17.6624 27.0284 17.6958 27.2294C17.7293 27.4304 17.7573 27.6565 17.7796 27.9077H17.8131C17.8243 27.7235 17.8466 27.5281 17.8801 27.3215C17.9192 27.115 17.9638 26.8945 18.0141 26.66L20.0741 18.0264H22.2011Z" fill="white"/>
+<defs>
+<filter id="filter0_f_96_5319" x="1.57007" y="13.5352" width="25" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.25" result="effect1_foregroundBlur_96_5319"/>
+</filter>
+<linearGradient id="paint0_linear_96_5319" x1="7.54507" y1="12.7352" x2="20.5951" y2="35.3352" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2368C4"/>
+<stop offset="0.5" stop-color="#1A5DBE"/>
+<stop offset="1" stop-color="#1146AC"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="9.02002" y="3.03516" width="21" height="26" rx="3.25" fill="#33C481"/>
+<path d="M9.02002 6.28516C9.02002 4.49023 10.4751 3.03516 12.27 3.03516H20.02V10.0352H30.02V16.0352H9.02002V6.28516Z" fill="#21A366"/>
+<path d="M9.02002 10.0352H20.02V16.0352H30.02V22.0352H9.02002V10.0352Z" fill="#107C41"/>
+<path d="M9.02002 16.0352H20.02V22.0352H30.02V25.7852C30.02 27.5801 28.5649 29.0352 26.77 29.0352H12.27C10.4751 29.0352 9.02002 27.5801 9.02002 25.7852V16.0352Z" fill="#185C37"/>
+<mask id="mask0_96_6109" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="9" y="3" width="22" height="27">
+<rect x="9.02002" y="3.03516" width="21" height="26" rx="3.25" fill="#33C481"/>
+</mask>
+<g mask="url(#mask0_96_6109)">
+<g filter="url(#filter0_f_96_6109)">
+<rect x="2.02002" y="11.0352" width="14" height="13" rx="1.5" fill="#272320"/>
+</g>
+</g>
+<rect x="2.02002" y="9.03516" width="14" height="14" rx="1.5" fill="url(#paint0_linear_96_6109)"/>
+<path d="M12.4745 20.0353H10.8407L9.22918 17.2026C9.19944 17.1543 9.1697 17.0911 9.13996 17.013C9.11394 16.9349 9.08606 16.842 9.05632 16.7342H9.03401C9.01543 16.7862 8.99126 16.8532 8.96152 16.9349C8.93178 17.013 8.89275 17.1059 8.84442 17.2137L7.20503 20.0353H5.56006L8.17528 16.026L5.77753 12.0391H7.4448L8.83327 14.6431C8.8816 14.7361 8.92621 14.8346 8.9671 14.9387C9.01171 15.0428 9.05446 15.1506 9.09535 15.2621H9.11766C9.15855 15.1617 9.2013 15.0576 9.24591 14.9498C9.29424 14.842 9.34442 14.7324 9.39646 14.6208L10.8853 12.0391H12.4243L9.97081 16.0037L12.4745 20.0353Z" fill="white"/>
+<defs>
+<filter id="filter0_f_96_6109" x="-0.97998" y="8.03516" width="20" height="19" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.5" result="effect1_foregroundBlur_96_6109"/>
+</filter>
+<linearGradient id="paint0_linear_96_6109" x1="4.45252" y1="8.12516" x2="13.5875" y2="23.9452" gradientUnits="userSpaceOnUse">
+<stop stop-color="#18884F"/>
+<stop offset="0.5" stop-color="#117E43"/>
+<stop offset="1" stop-color="#0B6631"/>
+</linearGradient>
+</defs>
+</svg>

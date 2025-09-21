@@ -1,0 +1,28 @@
+<svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="9.07007" y="3.03516" width="21" height="26" rx="3.25" fill="#41A5EE"/>
+<path d="M9.07007 10.0352H30.0701V16.0352H9.07007V10.0352Z" fill="#2B7CD3"/>
+<path d="M9.07007 16.0352H30.0701V22.0352H9.07007V16.0352Z" fill="#185ABD"/>
+<path d="M9.07007 22.0352H30.0701V25.7852C30.0701 27.5801 28.615 29.0352 26.8201 29.0352H12.3201C10.5251 29.0352 9.07007 27.5801 9.07007 25.7852V22.0352Z" fill="#103F91"/>
+<mask id="mask0_96_5304" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="9" y="3" width="22" height="27">
+<rect x="9.07007" y="3.03516" width="21" height="26" rx="3.25" fill="#41A5EE"/>
+</mask>
+<g mask="url(#mask0_96_5304)">
+<g filter="url(#filter0_f_96_5304)">
+<rect x="2.07007" y="11.0352" width="14" height="13" rx="1.5" fill="#272320"/>
+</g>
+</g>
+<rect x="2.07007" y="9.03516" width="14" height="14" rx="1.5" fill="url(#paint0_linear_96_5304)"/>
+<path d="M14.4849 12.0391L12.2991 20.0353H10.7489L9.26564 14.5483C9.23218 14.4182 9.2043 14.2825 9.18199 14.1413C9.15969 13.9963 9.14482 13.8457 9.13738 13.6896H9.11508C9.10021 13.8495 9.07976 14 9.05374 14.1413C9.03144 14.2825 9.00355 14.4164 8.9701 14.5428L7.45896 20.0353H5.8809L3.65601 12.0391H5.156L6.56677 17.7714C6.60022 17.8903 6.62625 18.0223 6.64483 18.1673C6.66342 18.3085 6.67829 18.4628 6.68944 18.6301H6.71732C6.72848 18.5074 6.74706 18.3736 6.77309 18.2286C6.80283 18.0836 6.84 17.9275 6.88461 17.7602L8.49612 12.0391H9.90689L11.4125 17.816C11.4385 17.9163 11.4626 18.0334 11.485 18.1673C11.5073 18.3011 11.5258 18.4517 11.5407 18.6189H11.563C11.5705 18.4963 11.5853 18.3662 11.6076 18.2286C11.6336 18.0911 11.6634 17.9442 11.6968 17.7881L13.0686 12.0391H14.4849Z" fill="white"/>
+<defs>
+<filter id="filter0_f_96_5304" x="-0.929932" y="8.03516" width="20" height="19" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.5" result="effect1_foregroundBlur_96_5304"/>
+</filter>
+<linearGradient id="paint0_linear_96_5304" x1="4.50257" y1="8.12516" x2="13.6376" y2="23.9452" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2368C4"/>
+<stop offset="0.5" stop-color="#1A5DBE"/>
+<stop offset="1" stop-color="#1146AC"/>
+</linearGradient>
+</defs>
+</svg>
